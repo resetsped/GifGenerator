@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">GIF Генератор</string>
+    <string name="hint_login">Логин</string>
+    <string name="hint_password">Пароль</string>
+    <string name="btn_login">ВОЙТИ</string>
+    <string name="author_info">Разработчик: Иванов Иван, группа RIBO-00-21</string>
+    <string name="app_title">Вход в приложение</string>
+    <string name="error_empty_fields">Заполните все поля</string>
+    <string name="error_network">Ошибка сети. Проверьте подключение.</string>
+    <string name="hint_search">Поиск GIF...</string>
+    <string name="btn_search">Найти</string>
+    <string name="btn_random">Случайная GIF</string>
+    <string name="btn_favorites">Избранное</string>
+    <string name="menu_share">Поделиться</string>
+    <string name="menu_save">В избранное</string>
+    <string name="tab_search">Поиск</string>
+    <string name="tab_favorites">Избранное</string>
+    <string name="msg_saved">GIF сохранена в избранное</string>
+    <string name="msg_already_saved">Уже в избранном</string>
+    <string name="msg_loading">Загрузка...</string>
+    <string name="msg_no_results">Ничего не найдено</string>
+</resources>
